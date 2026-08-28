@@ -123,7 +123,3 @@ The backend suite covers chunking, retrieval fallback, skill routing, citation v
 ## Extending the system
 
 Add a writing behavior as a versioned skill in `backend/app/skills`, register its intent in `SkillRouter`, and test its prompt contract independently. Add a retrieval strategy behind the `Retriever` protocol so orchestration and API contracts stay stable. For production, add migrations, authentication/authorization, rate limits, OpenTelemetry export, and an object store for large artifacts.
-
-## Demo
-
-The repository includes a two-to-three minute recording script in `docs/demo-script.md`. The actual video requires the candidate's camera and narration and is intentionally not fabricated by the application.
